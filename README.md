@@ -6,6 +6,8 @@ son complément écrit avec E. Noether, ainsi que la bibliographie et les listes
 rendus et de livres auxquels Emmy Noether a participé. Les textes portent notamment sur les invariants, les idéaux,
 les corps, les algèbres et leurs représentations. L’édition est publiée en PDF et en LaTeX modifiable.
 
+**Trente-trois articles dans un texte plus récent (22 décembre 2026).** Les articles 1 à 16, 18 à 31, 33, 35 et 36 ont été relus en entier à côté de l’allemand et corrigés (Claude Opus 5.6, effort extra high) : [les lire en français](https://openmaths.org/editions/emmy-noether/2026-12-22/noether-selected-papers-1907-1930.pdf#page=940) dans [l’édition en allemand et en dix traductions](https://openmaths.org/editions/emmy-noether/2026-12-22/), avec un glossaire et un guide des notations en français ([LaTeX et autres fichiers](https://github.com/KokunoYumeto/emmy-noether/releases/tag/noether-selected-2026-12-22)). Les autres articles, le cours et la bibliographie sont dans l’édition complète :
+
 [**Lire le texte de base — PDF, 496 pages**](https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/01-noether-fr-texte-base.pdf) ·
 [Texte avec émendations — PDF, 501 pages](https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/04-noether-fr-emendations.pdf) ·
 [Tous les fichiers de l’édition](https://github.com/KokunoYumeto/emmy-noether-fr/releases/tag/noether-fr-2026-11-15-r2)
